@@ -2,4 +2,4 @@ joblib
 pandas
 numpy
 xgboost
-sklearn
+scikit-learn
